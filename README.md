@@ -1,4 +1,4 @@
-# 🖥️ Portfólio: Desenvolvimento Frontend – Pró Colchões
+# 🖥️ Desenvolvimento Frontend – Pró Colchões
 
 Este repositório apresenta o código-fonte de múltiplos **componentes e páginas institucionais** desenvolvidos por **Matheus Trajano**, atualmente **em produção** no site oficial da **Pró Colchões**.
 
