@@ -9,7 +9,8 @@ O projeto foi criado **do zero** utilizando **HTML5, CSS3 e JavaScript (Vanilla 
 ### 🚀 Demonstração em Produção
 
 - **Conheça Nossa História:** [procolchoes.com.br/conheca-nossa-historia](https://www.procolchoes.com.br/conheca-nossa-historia/)  
-- **Catálogos no Site:** [procolchoes.com.br/catalogos](https://www.procolchoes.com.br/catalogos/)  
+- **Catálogos no Site:** [procolchoes.com.br/catalogos](https://www.procolchoes.com.br/catalogos/)  (Conteúdo restrito: acessível apenas para usuários cadastrados e conectados.
+)
 - **Popup de Leads e Barra de Notícias:** Visíveis durante a navegação geral do site.
 
 ---
