@@ -1,10 +1,20 @@
-# 🖥️ Desenvolvimento Frontend – Pró Colchões
+<div align="center">
 
-Este repositório apresenta o código-fonte de múltiplos **componentes e páginas institucionais** desenvolvidos por **Matheus Trajano**, atualmente **em produção** no site oficial da **Pró Colchões**.
+# 🛏️ Frontend em Produção — Pró Colchões
 
-O projeto foi criado **do zero** utilizando **HTML5, CSS3 e JavaScript (Vanilla JS)**, com foco em **soluções customizadas, performáticas e seguras**, integradas à plataforma **Agile E-commerce**.
+Componentes e páginas institucionais desenvolvidos do zero em HTML5/CSS3/Vanilla JS, em produção no site oficial da Pró Colchões e integrados à plataforma Agile E-commerce.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</div>
 
 ---
+
+## Visão geral
+
+Conjunto de **componentes e páginas institucionais** desenvolvidos por **Matheus Trajano**, **em produção** no site oficial da **Pró Colchões**. Soluções customizadas, performáticas e seguras, integradas à plataforma **Agile E-commerce** sem quebrar o ambiente existente.
 
 ### 🚀 Demonstração em Produção
 
@@ -48,7 +58,8 @@ Este projeto comprova minha capacidade de **entregar soluções frontend robusta
 
 ---
 
-### 📩 Contato
+<div align="center">
 
-Desenvolvido por **Matheus Trajano**  
-[💼 LinkedIn](https://www.linkedin.com/in/matheus-trajano-5179a7378) | [✉️ E-mail](mailto:matheustrajano454@gmail.com)
+Desenvolvido por **Matheus Trajano** · [LinkedIn](https://www.linkedin.com/in/matheus-trajano-5179a7378/) · [E-mail](mailto:matheustrajano454@gmail.com)
+
+</div>
